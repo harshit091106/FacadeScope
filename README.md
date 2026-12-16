@@ -4,6 +4,16 @@
 
 FacadeScope is an interactive Streamlit dashboard for exploring building facade characteristics and building-level attributes across countries. It presents an overview of the dataset, country-level exploration, facade analysis, and a building-details view.
 
+
+## Live Dashboard
+
+Explore the deployed FacadeScope dashboard here:
+
+[**Launch FacadeScope Dashboard**](https://facadescope.streamlit.app/)
+
+The dashboard is deployed using Streamlit Community Cloud.
+
+
 ## Dashboard features
 
 - **Overview:** dataset KPIs, a dataset preview, country and floor distributions, facade-feature summaries, and a facade-width-versus-height scatter plot.
