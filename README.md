@@ -77,8 +77,11 @@ The dashboard uses a prepared CSV dataset named `facadescope_dashboard_data.csv`
 The dataset's non-commercial condition matters: keep use and hosting non-commercial unless you obtain separate permission from the relevant rights holders. The dataset licence applies to the dataset and its adaptations; it does not automatically license the FacadeScope application code. See [`DATASET_LICENSE.md`](DATASET_LICENSE.md) for the dataset notice. This is a practical attribution note, not legal advice.
 
 ## Screenshots
+<img width="1917" height="965" alt="Screenshot 2026-12-16 204334" src="https://github.com/user-attachments/assets/f54da188-e320-4e52-a795-5f565df1c12c" />
+<img width="1853" height="908" alt="Screenshot 2026-12-16 204509" src="https://github.com/user-attachments/assets/51e931dd-12bf-4a96-bb3e-a072902c00e9" />
+<img width="1917" height="970" alt="Screenshot 2026-12-16 204542" src="https://github.com/user-attachments/assets/804f6cb9-8b74-45b7-8302-670632bdfc86" />
+<img width="1917" height="890" alt="Screenshot 2026-12-16 204600" src="https://github.com/user-attachments/assets/8f91c396-f6a8-46be-b6af-8bcb7d48b77c" />
 
-Add screenshots of the completed dashboard to `assets/screenshots/` and embed them here when ready.
 
 ## Project status
 
