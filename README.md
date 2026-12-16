@@ -73,3 +73,20 @@ Add screenshots of the completed dashboard to `assets/screenshots/` and embed th
 ## Project status
 
 The interactive dashboard implementation is prepared. Public release and live deployment are pending repository setup, dataset-licence verification, and deployment testing.
+
+
+## Dataset Attribution & Licensing
+
+This project uses the **Large Scale Architectural Asset Dataset (LSAA)**, specifically the `Properties23K.csv` dataset.
+
+**Original dataset:** [LSAA – Large Scale Architectural Asset Dataset](https://github.com/ZPdesu/lsaa-dataset)
+
+**Original research paper:**  
+*Large Scale Architectural Asset Extraction from Panoramic Imagery*  
+Authors: Peihao Zhu, Wamiq Reyaz Para, Anna Fruehstueck, John Femiani, and Peter Wonka.
+
+**Dataset licence:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+
+The dataset used in FacadeScope has been processed and prepared for exploratory data analysis. The original dataset creators retain their original attribution.
+
+Any redistribution or adaptation of the dataset must comply with the original licence terms.
