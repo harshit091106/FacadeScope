@@ -78,9 +78,9 @@ The dataset's non-commercial condition matters: keep use and hosting non-commerc
 
 ## Screenshots
 <img width="1917" height="965" alt="Screenshot 2026-12-16 204334" src="https://github.com/user-attachments/assets/f54da188-e320-4e52-a795-5f565df1c12c" />
-<img width="1853" height="908" alt="Screenshot 2026-12-16 204509" src="https://github.com/user-attachments/assets/51e931dd-12bf-4a96-bb3e-a072902c00e9" />
-<img width="1917" height="970" alt="Screenshot 2026-12-16 204542" src="https://github.com/user-attachments/assets/804f6cb9-8b74-45b7-8302-670632bdfc86" />
-<img width="1917" height="890" alt="Screenshot 2026-12-16 204600" src="https://github.com/user-attachments/assets/8f91c396-f6a8-46be-b6af-8bcb7d48b77c" />
+<img width="1917" height="965" alt="Screenshot 2026-12-16 204857" src="https://github.com/user-attachments/assets/1e3d79cf-17f9-4772-886a-efaee753685b" />
+<img width="1917" height="962" alt="Screenshot 2026-12-16 204922" src="https://github.com/user-attachments/assets/804aed6d-4f44-47e3-921b-eaa85e351837" />
+<img width="1916" height="912" alt="Screenshot 2026-12-16 204944" src="https://github.com/user-attachments/assets/402a1900-8973-4849-ab53-20dea880f065" />
 
 
 ## Project status
